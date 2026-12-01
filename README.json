@@ -134,7 +134,7 @@
             "open_issues": 0,
             "owner": "fuyichen0725",
             "repo": "blinkmimic",
-            "stars": 343,
+            "stars": 347,
             "topics": [
               "humanoid-robotics",
               "lafan1",
@@ -181,11 +181,11 @@
             "id": 1467314603,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-24T03:15:19Z",
+            "last_commit": "2026-12-01T05:49:34Z",
             "open_issues": 0,
             "owner": "chenyizhi123",
             "repo": "Zeta0",
-            "stars": 114,
+            "stars": 120,
             "topics": [
               "3d-printing",
               "dexterous-manipulation",
@@ -868,7 +868,7 @@
             "open_issues": 575,
             "owner": "UZ-SLAMLab",
             "repo": "ORB_SLAM3",
-            "stars": 9282,
+            "stars": 9284,
             "topics": [
               "slam-algorithms"
             ]
@@ -891,7 +891,7 @@
             "open_issues": 214,
             "owner": "HKUST-Aerial-Robotics",
             "repo": "VINS-Fusion",
-            "stars": 4804,
+            "stars": 4803,
             "topics": []
           },
           "first_seen": "2026-08-28T15:19:59.689Z"
@@ -946,7 +946,7 @@
             "open_issues": 12,
             "owner": "MuShibo",
             "repo": "Micro-Wheeled_leg-Robot",
-            "stars": 3906,
+            "stars": 3917,
             "topics": []
           },
           "first_seen": "2026-08-28T15:19:59.689Z"
@@ -988,7 +988,7 @@
             "open_issues": 4,
             "owner": "zeroth-robotics",
             "repo": "zeroth-bot",
-            "stars": 857,
+            "stars": 859,
             "topics": [
               "humanoid",
               "rl",
@@ -1014,7 +1014,7 @@
             "open_issues": 2,
             "owner": "hshi74",
             "repo": "toddlerbot",
-            "stars": 812,
+            "stars": 813,
             "topics": []
           },
           "first_seen": "2026-08-28T15:19:59.689Z"
@@ -1101,10 +1101,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-29T16:25:35Z",
-            "open_issues": 164,
+            "open_issues": 167,
             "owner": "Genesis-Embodied-AI",
             "repo": "genesis-world",
-            "stars": 30338,
+            "stars": 30342,
             "topics": []
           },
           "first_seen": "2026-08-28T15:19:59.689Z"
@@ -1122,10 +1122,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-08-04T16:38:18Z",
-            "open_issues": 173,
+            "open_issues": 175,
             "owner": "mani-skill",
             "repo": "ManiSkill",
-            "stars": 3559,
+            "stars": 3563,
             "topics": [
               "embodied-ai",
               "reinforcement-learning",
@@ -1149,11 +1149,11 @@
             "id": 898162230,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T10:31:48Z",
+            "last_commit": "2026-12-01T15:38:56Z",
             "open_issues": 88,
             "owner": "google-deepmind",
             "repo": "mujoco_playground",
-            "stars": 2358,
+            "stars": 2359,
             "topics": []
           },
           "first_seen": "2026-08-28T15:19:59.689Z"
@@ -1174,7 +1174,7 @@
             "open_issues": 25,
             "owner": "roboterax",
             "repo": "humanoid-gym",
-            "stars": 2129,
+            "stars": 2130,
             "topics": [
               "ai",
               "artificial-intelligence",
@@ -1200,10 +1200,10 @@
             "language": "Python",
             "license": "NOASSERTION",
             "last_commit": "2026-11-28T21:22:08Z",
-            "open_issues": 69,
+            "open_issues": 71,
             "owner": "robocasa",
             "repo": "robocasa",
-            "stars": 1899,
+            "stars": 1901,
             "topics": [
               "humanoid-robot",
               "physics-simulation",
@@ -1229,7 +1229,7 @@
             "open_issues": 40,
             "owner": "robfiras",
             "repo": "loco-mujoco",
-            "stars": 1506,
+            "stars": 1508,
             "topics": []
           },
           "first_seen": "2026-11-21T10:57:53.209Z"
@@ -1271,7 +1271,7 @@
             "open_issues": 27,
             "owner": "carlosferrazza",
             "repo": "humanoid-bench",
-            "stars": 808,
+            "stars": 809,
             "topics": []
           },
           "first_seen": "2026-08-28T15:19:59.689Z"
@@ -1534,7 +1534,7 @@
             "open_issues": 1,
             "owner": "noahcao",
             "repo": "FAB",
-            "stars": 169,
+            "stars": 170,
             "topics": []
           },
           "first_seen": "2026-11-21T10:57:53.209Z"
@@ -1583,11 +1583,11 @@
             "id": 1321282207,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T05:59:04Z",
+            "last_commit": "2026-11-30T19:03:21Z",
             "open_issues": 0,
             "owner": "AIGeeksGroup",
             "repo": "MotionMamba2.0",
-            "stars": 51,
+            "stars": 52,
             "topics": []
           },
           "first_seen": "2026-11-24T13:38:54.538Z"
@@ -1597,7 +1597,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T13:33:27.657Z",
+    "last_updated": "2026-12-01T20:58:15.234Z",
     "original_repository_info": {
       "archived": false,
       "description": "A Paper List for Humanoid Robot Learning.",
@@ -1605,14 +1605,14 @@
       "id": 881022384,
       "language": "Python",
       "license": "MIT",
-      "last_commit": "2026-11-30T13:03:51Z",
+      "last_commit": "2026-12-01T13:04:10Z",
       "open_issues": 1,
       "owner": "YanjieZe",
       "repo": "awesome-humanoid-robot-learning",
-      "stars": 2919,
+      "stars": 2920,
       "topics": []
     },
-    "original_repository_sha": "ed0210ebcca3abb451237c9b812c25a9650f930a",
+    "original_repository_sha": "c1464a57aacb14704df875d2ba0c4234212e662d",
     "enhanced_repository": "enhansome/enhansome-humanoid-robot-learning",
     "enhanced_repository_description": null,
     "title": "Awesome-Humanoid-Robot-Learning with stars"
